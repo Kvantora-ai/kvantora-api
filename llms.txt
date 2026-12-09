@@ -1,0 +1,23 @@
+# Kvantora API
+
+> Единый API агрегатора нейросетей Квантора (Kvantora.ai). Каталог и архив содержат 400+ моделей. Текущая доступность указана для каждой операции.
+
+Базовый URL OpenAI-совместимого клиента — https://api.kvantora.ai/v1.
+
+## Быстрый старт
+
+- [Первый запрос](https://docs.kvantora.ai/quickstart.md): ключ, модель, оценка и пример вызова.
+- [Каталог моделей](https://kvantora.ai/models): модели и цены в рублях.
+- [Справочник каталога](https://docs.kvantora.ai/models.md): публичные ID, фильтры и доступность операций.
+- [Аутентификация](https://docs.kvantora.ai/authentication.md): API-ключи и права.
+- [Матрица совместимости](https://docs.kvantora.ai/compatibility.md): форматы Chat, Responses и Messages, поддерживаемые параметры.
+- [OpenAPI](https://docs.kvantora.ai/openapi.yaml): схема запросов и ответов.
+
+## Стоимость и интеграции
+
+- [Баланс и стоимость](https://docs.kvantora.ai/billing.md): предварительная оценка, лимиты и расчёты.
+- [Ошибки и повторы](https://docs.kvantora.ai/errors.md): идемпотентность и результат при сетевой ошибке.
+- [MCP](https://docs.kvantora.ai/mcp.md): подключение совместимого клиента.
+- [Kvantora Flow](https://github.com/Kvantora-ai/kvantora-flow): автоматизации и ИИ-агенты.
+- [Полный индекс документации](https://docs.kvantora.ai/llms.txt): модели, API, Flow и агенты.
+- [Поддержка](https://kvantora.ai/contacts): support@kvantora.ai.
